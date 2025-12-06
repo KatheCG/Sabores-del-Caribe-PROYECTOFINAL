@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabores del Caribe - Frescura y alegría</title>
+    
+    <!-- Enlace al diseño CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Enlace al archivo CSS -->
+    <link rel="stylesheet" href="../css/sitio.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌴</text></svg>">
+    
+    <!-- Configuración de Tailwind/Fuentes -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Pacifico:wght@400;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F8F5F2; /* Fondo de papel ligero */
+            color: #333;
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+
+    <!-- Sección 1 de Navegación (NAV) -->
+    <nav class="sticky top-0 z-50 bg-white shadow-lg">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center py-4">
+            <!-- Logo y Título -->
+            <div class="flex items-center space-x-2">
+                <span class="text-3xl title-font text-teal-600">Sabores del Caribe</span>
+            </div>
+            
+            <!-- Enlaces de Navegación -->
+            <div class="hidden md:flex space-x-6 text-lg font-medium">
+                <a href="#inicio" class="text-gray-600 hover:text-teal-600 transition duration-300">Inicio</a>
+                <a href="#menu" class="text-gray-600 hover:text-teal-600 transition duration-300">Menú</a>
+                <a href="#pedidos" class="text-teal-600 font-bold hover:text-teal-700 transition duration-300 border-b-2 border-teal-600 pb-1">Pedidos</a>
+                <a href="#contacto" class="text-gray-600 hover:text-teal-600 transition duration-300">Contacto</a>
+            </div>
+
+            <!-- Botón de Menú Móvil -->
+            <button id="menu-btn" class="md:hidden text-gray-600 hover:text-teal-600 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+        
+        <!-- Menú Móvil -->
+        <div id="mobile-menu" class="hidden md:hidden bg-gray-50 border-t">
+            <a href="#inicio" class="block py-2 px-4 text-sm hover:bg-gray-200">Inicio</a>
+            <a href="#menu" class="block py-2 px-4 text-sm hover:bg-gray-200">Menú</a>
+            <a href="#pedidos" class="block py-2 px-4 text-sm hover:bg-gray-200 font-bold text-teal-600">Pedidos</a>
+            <a href="#contacto" class="block py-2 px-4 text-sm hover:bg-gray-200">Contacto</a>
+        </div>
+    </nav>
+
+    <main>
+        
+        <!-- Sección 2: INICIO-->
+        <section id="inicio" class="py-20 md:py-32 bg-gray-900 text-white" id="hero">
+            <div class="container mx-auto text-center px-4 backdrop-filter backdrop-blur-sm bg-black bg-opacity-40 p-8 rounded-xl">
+                <h1 class="text-5xl md:text-7xl title-font mb-4 text-yellow-400">Sabores del Caribe</h1>
+                <p class="text-xl md:text-2xl font-light mb-8 italic">"Frescura y alegria en cada bocado"</p>
+                <a href="#menu" class="bg-teal-600 hover:bg-teal-700 text-white font-bold py-3 px-8 rounded-full transition duration-300 shadow-xl">Ver Menú Completo</a>
+            </div>
+        </section>
+
+        <!-- Sección 3: MENÚ -->
+        <section id="menu" class="py-16 bg-white">
+            <div class="container mx-auto px-4">
+                <h2 class="text-4xl title-font text-center text-teal-600 mb-12 border-b-2 border-teal-200 pb-3">Nuestro Menú Caribeño</h2>
+                
+                <!-- El menú usa una cuadrícula de 2 columnas -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    
+                    <!-- Elemento del Menú 1: Rice and Beans -->
+                    <div class="bg-yellow-50 p-4 rounded-xl shadow-lg hover:shadow-xl transition duration-300 flex items-center space-x-4">
+                        <!-- Imagen de menú - Usando una ruta a la nueva carpeta assets -->
+                        <img src="../assets/img/fotoriceandbeans.jpg" 
+                             alt="Rice and Beans" 
+                             class="w-24 h-24 object-cover rounded-xl"
+                             onerror="this.onerror=null;this.src='https://placehold.co/96x96/a8a29e/ffffff?text=1'"
+                        >
+                        <div>
+                            <h3 class="text-2xl font-semibold text-gray-800 mb-1">Rice and Beans</h3>
+                            <p class="text-gray-600 text-sm mb-2">Arroz cocinado en leche de coco, frijoles rojos, y el secreto de la casa.</p>
+                            <span class="text-teal-600 font-bold text-lg">¢5,000</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Elemento del Menú 2: Pati -->
+                    <div class="bg-yellow-50 p-4 rounded-xl shadow-lg hover:shadow-xl transition duration-300 flex items-center space-x-4">
+                        <!-- Imagen de menú - Usando una ruta a la nueva carpeta assets -->
+                        <img src="../assets/img/fotopati.jpg" 
+                             alt="Pati" 
+                             class="w-24 h-24 object-cover rounded-xl"
+                             onerror="this.onerror=null;this.src='https://placehold.co/96x96/a8a29e/ffffff?text=2'"
+                        >
+                        <div>
+                            <h3 class="text-2xl font-semibold text-gray-800 mb-1">Pati</h3>
+                            <p class="text-gray-600 text-sm mb-2">La empanada caribeña por excelencia. Rellena de carne molida sazonada.</p>
+                            <span class="text-teal-600 font-bold text-lg">¢2,000</span>
+                        </div>
+                    </div>
+
+                    <!-- Elemento del Menú 3: Cocadas -->
+                    <div class="bg-yellow-50 p-4 rounded-xl shadow-lg hover:shadow-xl transition duration-300 flex items-center space-x-4">
+                         <!-- Imagen de menú - Usando una ruta a la nueva carpeta assets -->
+                        <img src="../assets/img/fotococadas.jpg" 
+                             alt="Cocadas" 
+                             class="w-24 h-24 object-cover rounded-xl"
+                             onerror="this.onerror=null;this.src='https://placehold.co/96x96/a8a29e/ffffff?text=3'"
+                        >
+                        <div>
+                            <h3 class="text-2xl font-semibold text-gray-800 mb-1">Cocadas</h3>
+                            <p class="text-gray-600 text-sm mb-2">Dulce tradicional a base de coco rallado y panela. Un final perfecto.</p>
+                            <span class="text-teal-600 font-bold text-lg">¢1,000</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Elemento del Menú 4: Pan Bon -->
+                    <div class="bg-yellow-50 p-4 rounded-xl shadow-lg hover:shadow-xl transition duration-300 flex items-center space-x-4">
+                        <!-- Imagen de menú - Usando una ruta a la nueva carpeta assets -->
+                        <img src="../assets/img/fotopanbon.jpg" 
+                             alt="Pan Bon" 
+                             class="w-24 h-24 object-cover rounded-xl"
+                             onerror="this.onerror=null;this.src='https://placehold.co/96x96/a8a29e/ffffff?text=4'"
+                        >
+                        <div>
+                            <h3 class="text-2xl font-semibold text-gray-800 mb-1">Pan Bon y Plantita</h3>
+                            <p class="text-gray-600 text-sm mb-2">El clásico pan de frutas con especias..</p>
+                            <span class="text-teal-600 font-bold text-lg">¢3,000</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 4: PEDIDOS (FORMULARIO) -->
+        <section id="pedidos" class="py-16 bg-teal-50">
+            <div class="container mx-auto px-4">
+                <h2 class="text-4xl title-font text-center text-teal-600 mb-12 border-b-2 border-teal-300 pb-3">Realiza tu Pedido</h2>
+                
+                <div class="max-w-xl mx-auto bg-white p-8 md:p-10 rounded-xl shadow-2xl">
+                    <form id="reservation-form" class="space-y-6">
+                        
+                        <!-- Campo Nombre -->
+                        <div>
+                            <label for="nombre" class="block text-sm font-medium text-gray-700 mb-1">Nombre Completo</label>
+                            <input type="text" id="nombre" name="nombre" placeholder="Ej: Juan Pérez" required 
+                                   class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:ring-teal-500 focus:border-teal-500 transition duration-150">
+                        </div>
+
+                        <!-- Campo Email -->
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Correo Electrónico</label>
+                            <input type="email" id="email" name="email" placeholder="ejemplo@correo.com" required 
+                                   class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:ring-teal-500 focus:border-teal-500 transition duration-150">
+                        </div>
+                        
+                        <!-- CAMPO: Teléfono (Añadido) -->
+                        <div>
+                            <label for="telefono" class="block text-sm font-medium text-gray-700 mb-1">Número de Teléfono</label>
+                            <input type="tel" id="telefono" name="telefono" placeholder="Ej: 8888-8888" required 
+                                   class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:ring-teal-500 focus:border-teal-500 transition duration-150">
+                        </div>
+
+                        <!-- Campo Hora de Entrega -->
+                        <div>
+                            <label for="hora" class="block text-sm font-medium text-gray-700 mb-1">Hora de Entrega Deseada</label>
+                            <input type="time" id="hora" name="hora" required 
+                                   class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:ring-teal-500 focus:border-teal-500 transition duration-150">
+                        </div>
+
+                        <!-- Campo Detalle del Pedido (Obligatorio) -->
+                        <div>
+                            <label for="detalle_pedido" class="block text-sm font-medium text-gray-700 mb-1">Detalle del Pedido (Especifique qué y cuántos)</label>
+                            <textarea id="detalle_pedido" name="detalle_pedido" rows="5" placeholder="Ej: 1 Rice and Beans, 2 Pati, 3 Cocadas." required
+                                      class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:ring-teal-500 focus:border-teal-500 transition duration-150"></textarea>
+                        </div>
+
+                        <!-- Botón de Envío -->
+                        <div>
+                            <button type="submit" 
+                                    class="w-full bg-teal-600 hover:bg-teal-700 text-white font-bold py-3 rounded-lg shadow-md transition duration-300 transform hover:scale-[1.02] focus:outline-none focus:ring-4 focus:ring-teal-300">
+                                Confirmar Pedido
+                            </button>
+                        </div>
+                    </form>
+                    
+                    <!-- Mensaje para mostrar el resultado del envío -->
+                    <div id="mensaje-reserva" class="mt-4 hidden p-3 rounded-lg font-medium border">
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Sección 5: CONTACTO -->
+        <section id="contacto" class="py-16 bg-gray-100">
+             <div class="container mx-auto px-4 text-center">
+                <h2 class="text-4xl title-font text-center text-teal-600 mb-12 border-b-2 border-teal-200 pb-3">Encuéntranos</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-left">
+                    <div class="p-6 rounded-xl bg-white shadow-lg">
+                        <h3 class="font-bold text-xl mb-2 text-teal-600">Dirección</h3>
+                        <p>Avenida Principal, Frente al Mar Caribe.</p>
+                        <p>Puerto Limón, Costa Rica</p>
+                    </div>
+                    <div class="p-6 rounded-xl bg-white shadow-lg">
+                        <h3 class="font-bold text-xl mb-2 text-teal-600">Teléfono y Email</h3>
+                        <p>+506 2798-CARIBE</p>
+                        <p class="text-teal-600 hover:underline">info@saboresdelcaribe.com</p>
+                    </div>
+                     <div class="p-6 rounded-xl bg-white shadow-lg">
+                        <h3 class="font-bold text-xl mb-2 text-teal-600">Horario</h3>
+                        <p>Lunes a Sábado: 10:30 AM - 10:00 PM</p>
+                        <p>Domingos: 11:00 AM - 04:00 PM</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-900 text-white py-6 mt-10">
+        <div class="container mx-auto text-center px-4">
+            <p>&copy; 2025 Sabores del Caribe. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Enlace al archivo JavaScript externo -->
+    <script src="../js/logica.js"></script>
+</body>
+</html>
